@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.nanonets.com)",
+      "WebFetch(domain:docstrange.nanonets.com)"
+    ]
+  }
+}
